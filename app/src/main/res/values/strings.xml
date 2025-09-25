@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SportLife</string>
+    <string name="sing_in">Вход</string>
+    <string name="registerhref">Нет аккаунта? Зарегистрироваться...</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+</resources>
